@@ -20,7 +20,10 @@ class _CounterScreenState extends State<CounterScreen> {
           children: [
             Text(
               '$clickCounter',
-              style: const TextStyle(
+              style: TextStyle(
+                color: clickCounter >= 10
+                        ? Colors.green
+                        : Colors.black,
                 fontSize: 160,
                 fontWeight: FontWeight.w100,
               ),
