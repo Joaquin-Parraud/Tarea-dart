@@ -2,6 +2,9 @@
 import 'package:flutter/material.dart';
 import 'package:contador_app/presentation/screens/counter/counter_screen.dart';
 
+// archivo: lib/presentation/screens/counter/counter_screen.dart
+import 'package:flutter/material.dart';
+
 void main() => runApp(const MyApp());
 
 class MyApp extends StatelessWidget {
@@ -17,8 +20,6 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// archivo: lib/presentation/screens/counter/counter_screen.dart
-import 'package:flutter/material.dart';
 
 class CounterScreen extends StatefulWidget {
   const CounterScreen({super.key});
