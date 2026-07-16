@@ -44,6 +44,7 @@ class _CounterScreenState extends State<CounterScreen> {
               clickCounter = 0;
               setState(() {});
             },
+            color: Colors.red,
           ),
           const SizedBox(height: 10),
           CustomButton(
@@ -53,6 +54,7 @@ class _CounterScreenState extends State<CounterScreen> {
               clickCounter--;
               setState(() {});
             },
+            color:Colors.blue
           ),
           const SizedBox(height: 10),
           CustomButton(
@@ -61,6 +63,7 @@ class _CounterScreenState extends State<CounterScreen> {
               clickCounter++;
               setState(() {});
             },
+            color: Colors.green
           ),
           const SizedBox(height:10),
           CustomButton(
@@ -69,6 +72,7 @@ class _CounterScreenState extends State<CounterScreen> {
               clickCounter += 10;
               setState(() {});
             },
+            color: Colors.brown,
           ),
         ],
       ),
@@ -79,14 +83,16 @@ class _CounterScreenState extends State<CounterScreen> {
 class CustomButton extends StatelessWidget {
   final IconData icon;
   final VoidCallback? onPressed;
+  final Color color;
 
-  const CustomButton({super.key, required this.icon, this.onPressed});
+  const CustomButton({super.key, required this.icon, this.onPressed, required this.color});
 
   @override
   Widget build(BuildContext context) {
     return FloatingActionButton(
       elevation: 5,
       onPressed: onPressed,
+      backgroundColor: color,
       child: Icon(icon),
     );
   }
