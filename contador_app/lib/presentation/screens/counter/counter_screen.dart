@@ -43,6 +43,12 @@ class _CounterScreenState extends State<CounterScreen> {
             onPressed: () {
               clickCounter = 0;
               setState(() {});
+              ScaffoldMessenger.of(context).showSnackBar(
+                const SnackBar(
+                  content: Text('Contador reiniciado'),
+                  duration: Duration(seconds: 3),
+                ),
+              );
             },
             color: Colors.red,
           ),
